@@ -7,6 +7,8 @@ Lake package, the Python package and the agent plugin. Release tags are `v0.x.y`
 
 ## Unreleased
 
+- Register four EU, UK and US recording and record-keeping sources for voicegate and refresh the coverage counts (#187).
+
 - Add the `lexcore-ref/1` citation-reference schema (`schemas/lexcore-ref-1.json`) and
   `lexcore verify-ref`, which reports each stored reference as `ok`, `changed`, `unknown` or
   `malformed` and exits `0`, `1` or `2` (`2` takes precedence over `1`). Unknown fields are
